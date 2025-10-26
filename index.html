@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Scroll to Top</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header id="page-top-header">
+        <h1>Header Halaman (Top Page Header)</h1>
+    </header>
+
+    <main>
+        <h2>Konten Panjang</h2>
+        <p>Gulir ke bawah untuk melihat tombol muncul.</p>
+        <div class="long-content-block">
+            <p>Ini adalah blok konten. (Scroll: 0-250px)</p>
+        </div>
+        <div class="long-content-block">
+            <p>Ini adalah blok konten. (Scroll: 250-500px) Tombol seharusnya mulai muncul setelah ini.</p>
+        </div>
+        <div class="long-content-block">
+            <p>Ini adalah blok konten. (Scroll: 500-750px)</p>
+        </div>
+        <div class="long-content-block">
+            <p>Ini adalah blok konten. (Scroll: 750-1000px)</p>
+        </div>
+        <div class="long-content-block">
+            <p>Ini adalah blok konten. (Scroll: 1000-1250px)</p>
+        </div>
+        <div class="long-content-block">
+            <p>Ini adalah blok konten. (Scroll: 1250-1500px)</p>
+        </div>
+        <div class="long-content-block">
+            <p>Ini adalah blok konten. (Scroll: 1500-1750px)</p>
+        </div>
+        <div class="long-content-block">
+            <p>Ini adalah blok konten. (Scroll: 1750-2000px)</p>
+        </div>
+        <div class="long-content-block">
+            <p>Ini adalah blok konten akhir. (Scroll: > 2000px)</p>
+        </div>
+    </main>
+    
+    <button id="scrollToTopBtn" title="Kembali ke Atas" class="hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

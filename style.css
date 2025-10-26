@@ -1,0 +1,71 @@
+/* Atur scroll-behavior agar transisi scroll lebih mulus */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: sticky; /* Agar header tetap terlihat saat scroll */
+    top: 0;
+    z-index: 10;
+}
+
+main {
+    padding: 20px;
+}
+
+/* Styling untuk memastikan kedalaman scroll > 2000px */
+.long-content-block {
+    height: 250px; /* 8 block * 250px = 2000px (ditambah header & padding) */
+    background-color: #fff;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Styling Tombol Scroll to Top */
+#scrollToTopBtn {
+    /* Ketentuan 1: Posisi di kanan bawah */
+    position: fixed;
+    bottom: 30px; 
+    right: 30px; 
+    
+    /* Ketentuan 2: Design tombol bebas (desain bundar dengan ikon panah) */
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 1;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    z-index: 999; 
+    
+    /* Ketentuan 3: Opacity untuk tidak mengganggu konten */
+    opacity: 0.5; /* Nilai opacity default (tidak mengganggu) */
+    transition: opacity 0.3s, background-color 0.3s; /* Transisi untuk hover dan muncul/hilang */
+}
+
+/* Ketentuan 3: Opacity menjadi 100% ketika hover */
+#scrollToTopBtn:hover {
+    opacity: 1;
+    background-color: #0056b3; 
+}
+
+/* Kelas untuk menyembunyikan/memunculkan tombol */
+.hidden {
+    /* Ketentuan: Tombol bersifat hidden */
+    display: none; 
+}
